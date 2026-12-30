@@ -6,6 +6,7 @@ This project demonstrates how to establish private network connectivity between 
 ---
 
 ## 🏗️ Architecture & Network Design
+![AWS VPC Peering Architecture](architecture-diagram.png.jpeg)
 
 | Component | Dev Environment (`Dev-VPC`) | Private Environment (`Dev-Private-VPC`) |
 | :--- | :--- | :--- |
